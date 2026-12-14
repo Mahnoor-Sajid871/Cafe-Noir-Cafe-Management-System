@@ -1,0 +1,45 @@
+# Build output & CMake generated files
+build/
+CMakeCache.txt
+CMakeCache.txt.prev
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+Testing/
+.cmake/
+.qt/
+*_autogen/
+
+# Qt Creator local user & clangd files
+.qtcreator/
+.qtc_clangd/
+CMakeLists.txt.user*
+qtcsettings.cmake
+
+# Compiled binaries & object files
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
+*.ilk
+*.app
+
+# Runtime generated outputs (created automatically at startup)
+data/backups/
+data/exports/
+data/invoices/
+data/reports/
+data/.write_probe
+
+# OS / Editor temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
