@@ -1,0 +1,50 @@
+CAFENOIR_DATA_V3
+SETTING|taxRate|5
+CATEGORY|Coffee
+CATEGORY|Snacks
+CATEGORY|Desserts
+INVENTORY|Coffee Beans|2000|g|300|1.5
+INVENTORY|Fresh Milk|5000|ml|800|0.2
+INVENTORY|Cocoa Powder|130|g|200|2
+INVENTORY|Sugar|985|g|150|0.15
+INVENTORY|Butter Croissant|20|pieces|5|80
+INVENTORY|Burger Buns|29|pieces|8|40
+INVENTORY|potato|4800|g|1000|0
+INVENTORY|Cooking oil|1980|ml|500|0
+INVENTORY|salt|997|g|200|0
+RESTOCK|Coffee Beans|1000|1796987808
+MENU|Cappuccino|380|menu_images/cappuccino.jpg|Coffee
+RECIPE|Cappuccino|Coffee Beans|18
+RECIPE|Cappuccino|Fresh Milk|150
+MENU|Latte|350|menu_images/latte.jpg|Coffee
+RECIPE|Latte|Coffee Beans|18
+RECIPE|Latte|Fresh Milk|180
+MENU|Classic Burger|550|menu_images/burger.jpg|Snacks
+RECIPE|Classic Burger|Burger Buns|1
+MENU|Crispy Fries|250|menu_images/item_1797160939821_e535d06c.png|Snacks
+RECIPE|Crispy Fries|potato|200
+RECIPE|Crispy Fries|Cooking oil|20
+RECIPE|Crispy Fries|salt|3
+MENU|Chocolate Brownie|290|menu_images/item_1797161261223_a2b4ea59.png|Desserts
+RECIPE|Chocolate Brownie|Cocoa Powder|20
+RECIPE|Chocolate Brownie|Sugar|15
+MENU|Butter Croissant|320|menu_images/butter_croissant.jpg|Desserts
+RECIPE|Butter Croissant|Butter Croissant|1
+BARISTA|Ali|06:00|14:00
+BARISTA|Sara|14:00|22:00
+BARISTA|Hamza|18:00|02:00
+DUTY|Ali
+ORDER|101|Ayesha|Latte|Ali|Served|367.5|1797153408|1|0|350|5|17.5|Card|Paid|367.5|0|INV-000101
+ORDER_ITEM|101|Latte|1|367.5
+ORDER|102|Bilal|Cappuccino|Sara|Preparing|798|1797158808|2|0|760|5|38|Cash|Paid|1000|202|INV-000102
+ORDER_ITEM|102|Cappuccino|2|399
+ORDER|103|mahnoor|Classic Burger (+2 more)|Hamza|Pending|1144.5|1797162010|3|1|1090|5|54.5|Card|Paid|1144.5|0|INV-000103
+ORDER_ITEM|103|Classic Burger|1|550
+ORDER_ITEM|103|Crispy Fries|1|250
+ORDER_ITEM|103|Chocolate Brownie|1|290
+DEDUCTED|103|Burger Buns|1
+DEDUCTED|103|potato|200
+DEDUCTED|103|Cooking oil|20
+DEDUCTED|103|salt|3
+DEDUCTED|103|Cocoa Powder|20
+DEDUCTED|103|Sugar|15
